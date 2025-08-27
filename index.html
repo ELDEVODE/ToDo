@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TODO LIST</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="wrapper" id="wrapper">
+      <div class="container">
+        <div class="header">
+          <h2>TODO LIST</h2>
+        </div>
+        <div class="main">
+          <div class="search-box">
+            <span class="material-icons">search</span>
+            <input type="search" placeholder="Search note..." id="search" />
+          </div>
+          <div class="filter">
+            <div class="select-wrapper">
+              <select class="filter-select" id="filterSelect">
+                <option value="all">ALL</option>
+                <option value="active">Active</option>
+                <option value="completed">Completed</option>
+              </select>
+              <span class="material-icons select-icon">expand_more</span>
+            </div>
+            <button class="theme-toggle" id="theme-toggle">
+              <span class="material-icons sun">light_mode</span>
+              <span class="material-icons moon">dark_mode</span>
+            </button>
+          </div>
+        </div>
+        <div class="activities">
+          <!-- Todo items will be dynamically loaded here from localStorage -->
+          
+        </div>
+        <button class="add-task-btn">
+          <span class="material-icons">add</span>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
